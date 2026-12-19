@@ -24,3 +24,9 @@ jobs:
 
       - name: Build and test using Maven
         run: mvn clean verify
+
+      - name: Upload JAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Java-Calculator
+          path: target/java-calculator-1.0-SNAPSHOT.jar
